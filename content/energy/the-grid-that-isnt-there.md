@@ -86,7 +86,7 @@ Now hold the two figures side by side.
 
 £250 a year to the few hundred households whose fields and gardens will carry the actual lines: a scandal. A national outrage. The papers write about it.
 
-£1.383 billion a year paid to nobody in particular for the grid's absence: a technical line item. A footnote in the annual report. No name on it, no face on it, spread invisibly across a million bills, and therefore no scandal at all.
+£1.383 billion this year paid to nobody in particular for the grid's absence: a technical line item. A footnote in the annual report. No name on it, no face on it, spread invisibly across a million bills, and therefore no scandal at all.
 
 That asymmetry is the whole politics of energy in one paragraph. The cost of fixing the problem is visible, concentrated, and attacked. The cost of not fixing it is invisible, diffuse, and accepted. And because the invisible cost is spread across every bill, the public pays it without ever being told what it is for.
 

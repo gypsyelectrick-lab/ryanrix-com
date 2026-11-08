@@ -29,7 +29,7 @@ It also produces a prediction that sounds absurd the first time you hear it: tha
 
 ## The Thought Experiment That Predicted Collapse
 
-In 1970, George Akerlof published a paper in the Quarterly Journal of Economics called "The Market for Lemons: Quality Uncertainty and the Market Mechanism.". It won him a share of the 2001 Nobel Memorial Prize in Economic Sciences, thirty-one years later.
+In 1970, George Akerlof published a paper in the Quarterly Journal of Economics called "The Market for Lemons: Quality Uncertainty and the Market Mechanism." It won him a share of the 2001 Nobel Memorial Prize in Economic Sciences, thirty-one years later.
 
 The setup is simple. We will use round numbers.
 
@@ -133,7 +133,7 @@ Economists have spent thirty years measuring it, and the answers do not line up.
 | Finkelstein and Poterba (2004), Journal of Political Economy | UK annuities | Contract choice tracked longevity the way adverse selection predicts, but showed no substantive mortality differences by contract size |
 | Lewis (2011), American Economic Review | eBay Motors auctions | Voluntary disclosure shaped prices, and its cost shaped both disclosure and price |
 
-The first result is the focus on. Pierre-André Chiappori and Bernard Salanié took data on French car insurance contracts and accidents and looked for the signature that adverse selection leaves: the customers with more cover should be the ones who claim more. They did not find it.
+The first result is the one to focus on. Pierre-André Chiappori and Bernard Salanié took data on French car insurance contracts and accidents and looked for the signature that adverse selection leaves: the customers with more cover should be the ones who claim more. They did not find it.
 
 That does not falsify the theory. It means the theory is not a license. You cannot point at a market, note that one side knows more, and conclude that it is failing.
 

@@ -90,4 +90,4 @@ The targets will keep coming. The consultations will keep coming. And the next t
 
 ---
 
-*This is the second in a series on the pragmatism pattern in UK energy and climate policy. Start here: <a href="/politics/burnham-energy-tax-cut/" target="_blank" rel="noopener noreferrer">The Labour PM Who Cut Your Climate Tax</a>*
+*This is the second in a series on the pragmatism pattern in UK energy and climate policy. Start here: <a href="/politics/burnham-energy-tax-cut/" target="_blank" rel="noopener noreferrer">The Labour PM Who Cut Your Climate Tax</a>*.
