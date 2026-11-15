@@ -40,12 +40,12 @@ The relationship is not one of conflict but of scale. Macroeconomic phenomena em
 
 ## The Main Schools of Thought
 
-Macroeconomics is more contested than microeconomics because it deals with questions that directly involve government policy. Different schools emphasise different mechanisms:
+Macroeconomics is more contested than microeconomics because it deals with questions that directly involve government policy. Different schools emphasize different mechanisms:
 
-- **Keynesian:** Emphasises that economies can get stuck in recessions due to insufficient demand. Advocates for active fiscal and monetary policy to manage the business cycle.
-- **Monetarist:** Emphasises the role of money supply in determining inflation. Argues that central banks should follow predictable rules rather than discretionary policy.
-- **Austrian:** Emphasises the danger of credit expansion and artificial interest rates. Argues that booms caused by easy money inevitably lead to busts.
-- **New Classical / Real Business Cycle:** Emphasises that markets adjust quickly and that recessions may be efficient responses to real shocks.
+- **Keynesian:** Emphasizes that economies can get stuck in recessions due to insufficient demand. Advocates for active fiscal and monetary policy to manage the business cycle.
+- **Monetarist:** Emphasizes the role of money supply in determining inflation. Argues that central banks should follow predictable rules rather than discretionary policy.
+- **Austrian:** Emphasizes the danger of credit expansion and artificial interest rates. Argues that booms caused by easy money inevitably lead to busts.
+- **New Classical / Real Business Cycle:** Emphasizes that markets adjust quickly and that recessions may be efficient responses to real shocks.
 - **Modern Monetary Theory (MMT):** Argues that a sovereign currency issuer cannot involuntarily default on its own currency and that the real constraint on spending is inflation, not debt.
 
 These schools disagree on many things, but they agree on the core data: GDP, inflation, unemployment, and interest rates are the key numbers.

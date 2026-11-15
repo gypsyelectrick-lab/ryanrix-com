@@ -128,7 +128,7 @@ The theory is clean, and clean theories are dangerous. Akerlof's model can be ma
 Economists have spent thirty years measuring it, and the answers do not line up.
 
 | Study | Market | What it found |
-|---|---|---|
+| - | - | - |
 | Chiappori and Salanié (2000), Journal of Political Economy | French automobile insurance | No evidence of asymmetric information |
 | Finkelstein and Poterba (2004), Journal of Political Economy | UK annuities | Contract choice tracked longevity the way adverse selection predicts, but showed no substantive mortality differences by contract size |
 | Lewis (2011), American Economic Review | eBay Motors auctions | Voluntary disclosure shaped prices, and its cost shaped both disclosure and price |

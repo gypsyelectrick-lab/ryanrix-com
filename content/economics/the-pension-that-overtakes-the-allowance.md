@@ -39,7 +39,7 @@ The rest of the ladder is frozen with it. The basic-rate limit is £37,700. The 
 
 That gap between the rate on the label and the rate paid on the last pound earned is the subject of <a href="/economics/the-90-percent-tax-rate-myth/" target="_blank" rel="noopener noreferrer">The 90% Tax Rate Myth</a>, and it matters here too. A government can leave every headline rate untouched and still collect more from the same person, because the amount that sits above the line is what gets taxed.
 
-This is the mechanism people call fiscal drag, and it is easier to see than it sounds. Wages rise in real terms and due to inflation. The line does not. So more of every pay packet sits above the line, and it is taxed at the same rates as before.
+This is the mechanism people call fiscal drag, and it is easier to see than it sounds. Wages rise, in real terms and with inflation. The line does not. So more of every pay packet sits above the line, and it is taxed at the same rates as before.
 
 The <a href="https://commonslibrary.parliament.uk/research-briefings/cbp-9687/" target="_blank" rel="noopener noreferrer">Commons Library's explainer on fiscal drag</a> collects the OBR's latest estimate: the freeze of income tax thresholds raises over £55 billion in 2030/31. The 2025 extension alone is forecast to raise £3.1 billion in 2028/29, rising to £11.6 billion in 2030/31. It also brings about 700,000 more people into income tax by 2030/31 - and that number only means anything against its baseline, which is what would have happened if the thresholds had gone on rising with inflation from 2028/29.
 
