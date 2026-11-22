@@ -25,7 +25,7 @@ This cycle is not an accident. It is the result of a carefully cultivated narrat
 Let us start with a simple observation. The total wealth of all the billionaires on earth is about $14 trillion. Sounds enormous. But consider what it is compared to:
 
 | Measure | Value |
-|---------|-------|
+| - | - |
 | Global GDP (annual) | ~$110 trillion |
 | Global household wealth | ~$500 trillion |
 | US federal budget (annual) | ~$6.5 trillion |

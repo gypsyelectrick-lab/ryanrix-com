@@ -80,7 +80,7 @@ Batteries do not solve this problem at grid scale. Even with aggressive deployme
 
 **Nuclear was abandoned for political, not technical reasons.**
 
-The German decision to phase out nuclear power was a response to Fukushima - an accident that occurred 9,000 kilometres away, in a country with a different regulatory system, different geology, and different reactor designs. German reactors had passed every safety review. There was no technical justification for shutting them down.
+The German decision to phase out nuclear power was a response to Fukushima - an accident that occurred 9,000 kilometers away, in a country with a different regulatory system, different geology, and different reactor designs. German reactors had passed every safety review. There was no technical justification for shutting them down.
 
 The decision was political. The Green Party had campaigned against nuclear power since the 1970s. Fukushima gave them the leverage to force an acceleration. The result was that Germany shut down its most reliable zero-carbon power source and increased its dependence on fossil fuels.
 

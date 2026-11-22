@@ -43,11 +43,11 @@ All of that complexity exists because the simple solution was never tried. But h
 
 ## The Tax You Did Not Know You Were Paying
 
-The United Kingdom applies a fuel duty of 52.95 pence on every litre of petrol and diesel sold. This tax has existed in various forms since 1909. It was originally introduced to fund road construction. It has nothing to do with climate.
+The United Kingdom applies a fuel duty of 52.95 pence on every liter of petrol and diesel sold. This tax has existed in various forms since 1909. It was originally introduced to fund road construction. It has nothing to do with climate.
 
 But it has the exact same effect as a carbon tax.
 
-One litre of petrol produces about 2.31 kilograms of CO2 when burned. The fuel duty on that litre is 52.95 pence. Divide the tax by the emissions:
+One liter of petrol produces about 2.31 kilograms of CO2 when burned. The fuel duty on that liter is 52.95 pence. Divide the tax by the emissions:
 
 > **52.95p ÷ 0.00231 tonnes = £229 per tonne of CO2**
 
@@ -107,7 +107,7 @@ This is the same institutional incentive structure that drives every other area 
 
 ## The French Lesson
 
-In 2018, the French government added a new carbon tax on top of existing fuel taxes. The total tax on diesel had already reached roughly €0.80 per litre - an effective carbon price of about €300 per tonne, well above any official estimate of the social cost. The new carbon tax was not pricing a new externality. It was increasing the tax on an already-overpriced commodity.
+In 2018, the French government added a new carbon tax on top of existing fuel taxes. The total tax on diesel had already reached roughly €0.80 per liter - an effective carbon price of about €300 per tonne, well above any official estimate of the social cost. The new carbon tax was not pricing a new externality. It was increasing the tax on an already-overpriced commodity.
 
 The result was the Gilets Jaunes - the largest street protests France had seen in decades. Millions of people, mostly in rural and suburban areas where there is no alternative to driving, took to the streets. The government eventually abandoned the tax. But the damage to the credibility of climate policy was done.
 
@@ -139,7 +139,7 @@ The idea of a carbon tax is one of the few genuinely elegant ideas in climate po
 
 The tragedy is that it was never applied correctly. It could not be, because the simple carbon tax was already hidden inside a tax that predated climate concern. The existing fuel duty was doing the job, silently and effectively. No one noticed, because noticing would have required admitting that the climate problem was already partly solved by a tax nobody liked.
 
-So instead of using the system already in place, governments built a new system on top of it - carbon taxes, trading schemes, subsidies, mandates - all justified by the claim that carbon was underpriced. They ignored the carbon price already embedded in every litre of petrol. They added more. And when people protested, they called them climate deniers.
+So instead of using the system already in place, governments built a new system on top of it - carbon taxes, trading schemes, subsidies, mandates - all justified by the claim that carbon was underpriced. They ignored the carbon price already embedded in every liter of petrol. They added more. And when people protested, they called them climate deniers.
 
 The next time a politician tells you we need a carbon price to solve climate change, ask them: what do you think fuel duty is? And if the answer is anything other than "a carbon tax we've been charging for a century," you know they have not done the math.
 

@@ -16,7 +16,7 @@ levels: "intermediate"
 
 The National Farmers' Union of the UK has a shiny new plan. If imported ammonium nitrate hits £500 a tonne, the government should pay growers up to 70% of the extra cost, capped at £50,000 per business. The union calls it a mirror of the compensation schemes the European Union runs for its farmers: state money, priced, capped, and triggered by a specific market price.
 
-The same government is planning to add a carbon tax to imported fertilizer. The Carbon Border Adjustment Mechanism - CBAM - commences on 1 January 2027, and fertilizer is in scope, alongside aluminium, cement, hydrogen, and iron and steel. Importers of covered goods will pay the state for the emissions embedded in what they bring in. The government says the tax is "not expected to add large costs." It also points to a "record £11.8bn investment" in farming this Parliament.
+The same government is planning to add a carbon tax to imported fertilizer. The Carbon Border Adjustment Mechanism - CBAM - commences on 1 January 2027, and fertilizer is in scope, alongside aluminum, cement, hydrogen, and iron and steel. Importers of covered goods will pay the state for the emissions embedded in what they bring in. The government says the tax is "not expected to add large costs." It also points to a "record £11.8bn investment" in farming this Parliament.
 
 So at the same moment, one part of the state is preparing to tax the imported input, and another part is being asked to refund the cost of that same input. The farmers are asking the state to compensate them for a cost its own border tax will add to, at a price trigger the market has already hit several times this year.
 
@@ -34,7 +34,7 @@ So far, so simple. The trouble starts with the other hand.
 
 ## The Second Price on the Same Molecule
 
-The United Kingdom already prices carbon at about £229 a tonne at the pump: 52.95 pence of fuel duty on a litre of petrol, divided by the 2.31 kilograms of CO2 it produces, with VAT on top pushing the effective price toward £350. We did the arithmetic in <a href="/energy/carbon-tax-already-exists/" target="_blank" rel="noopener noreferrer">The Carbon Tax That Already Exists</a> - a carbon tax above most official estimates of the damage, running for decades without the name.
+The United Kingdom already prices carbon at about £229 a tonne at the pump: 52.95 pence of fuel duty on a liter of petrol, divided by the 2.31 kilograms of CO2 it produces, with VAT on top pushing the effective price toward £350. We did the arithmetic in <a href="/energy/carbon-tax-already-exists/" target="_blank" rel="noopener noreferrer">The Carbon Tax That Already Exists</a> - a carbon tax above most official estimates of the damage, running for decades without the name.
 
 Now consider fertilizer. Nitrogen fertilizer is made from natural gas, and most of its embodied carbon comes from the ammonia step, where the gas is both feedstock and heat source. That carbon is already priced in petrol and in homes. A border tax on the same fertilizer is a second price on the same molecule, collected on top of the first.
 

@@ -20,7 +20,7 @@ levels: "advanced"
 That is not an impression. Here is the Bureau of Labor Statistics price index for the American city average, comparing annual averages in 2000 with annual averages in 2025:
 
 | Item | 2000 | 2025 | Change |
-|---|---|---|---|
+| - | - | - | - |
 | Televisions | 4,857.0 | 96.0 | -98% |
 | New vehicles | 142.8 | 178.5 | +25% |
 | All items | 172.2 | 321.9 | +87% |
@@ -106,6 +106,7 @@ The magnitude really is contested, and you should hear both sides.
 **Against.** Bruce Kimball and Jeremy Luke went back through 150 years of American higher education in <a href="https://doi.org/10.1017/ssh.2017.38" target="_blank" rel="noopener noreferrer">*Social Science History*</a> (2017) and found little validation for the theory except in particular periods. Tyler Cowen's 1996 paper is titled, flatly, <a href="https://doi.org/10.1007/s10824-005-7214-1" target="_blank" rel="noopener noreferrer">"Why I do not believe in the cost-disease"</a>, and his objection is worth considering: if a service is measured by hours of labor, a service that improves its quality while charging more looks like pure inflation.
 
 So treat the mechanism as established and the size as argued about.
+
 **The index measures list prices, not what people actually pay.** Published tuition has risen far faster than the average net price after discounts and aid. The sticker price is a real number, and so is the discount.
 
 **Quality cuts both ways.** If a hospital in 2025 can do things a hospital in 1985 could not, some of that price rise is payment for more, not the same thing costing more. The television index adjusts for that and the care index does not, which flatters the machines and penalizes the medicine.

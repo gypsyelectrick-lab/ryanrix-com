@@ -106,7 +106,7 @@ The Swiss system does not produce better-informed voters. It produces narrower q
 The debt figures need handling with care, because "Swiss debt" is at least three different numbers and the choice between them changes the answer by a factor of two.
 
 | Measure | Value | Compiled by |
-|---|---|---|
+| - | - | - |
 | Swiss net federal debt | 16.1% of GDP, end 2025 | Swiss Federal Finance Administration |
 | Swiss general government, gross | around 30% of GDP | Swiss Federal Finance Administration |
 | French general government, gross | 115.8% of GDP, Q2 2025 | Eurostat, Maastricht basis |

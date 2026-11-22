@@ -158,7 +158,7 @@ The parent already has the most powerful tool for managing screen time: they can
 Six different grievances. Six different villains. One solution in every case: more government power.
 
 | Problem | The Grievance | The Villain | The "Solution" | Previous Attempt | What Happened? |
-|---------|---------------|-------------|----------------|-----------------|----------------|
+| - | - | - | - | - | - |
 | Inequality | The rich have too much | Billionaires | Wealth tax | France, Sweden | Abandoned - capital flight, administrative costs exceeded revenue |
 | Relative poverty | Too many are poor | "The system" | More redistribution | EU welfare states, decades | Metric unchanged - definition ensures it cannot improve |
 | Food inflation | Corporations are gouging | "Greedflation" | Price controls | US, 1970s | Shortages, black markets, abandoned |

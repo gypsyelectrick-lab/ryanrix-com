@@ -74,7 +74,7 @@ Which means the useful question is not "how big is this company." It is: **what 
 When a firm holds customers and rivals stay away, the advantage usually comes from one of three places. They behave very differently, and only one of them tends to last.
 
 | Where the advantage comes from | How long it usually lasts | Who can end it |
-|---|---|---|
+| - | - | - |
 | Being better or cheaper | Until someone beats it | A competitor |
 | Network effects and switching costs | Years, sometimes decades | A rival with a different approach, or a rule that forces the door open |
 | A law that limits who may compete | Until the law changes | The government that wrote it |
