@@ -27,7 +27,7 @@ Three documents matter, and all three are primary.
 
 **The revenue claim.** In <a href="https://github.com/deepseek-ai/DeepInfer/blob/main/doc/inference_deployment_qa.md" target="_blank" rel="noopener noreferrer">the inference deployment Q&A</a> shipped with DeepInfer, DeepSeek states the 155 trillion tokens per day and the $38 per GPU-hour, explicitly "at valley pricing" - that is, at its off-peak, cheapest rates rather than the peak ones.
 
-**The price list.** DeepSeek's <a href="https://api-docs.deepseek.com/quick_start/pricing/" target="_blank" rel="noopener noreferrer">published API prices</a> run two models and two tariffs. For `deepseek-flash` the prices per million tokens are: input that hits the cache, $0.003 off-peak and $0.006 at peak; input that misses the cache, $0.15 and $0.30; output, $0.60 and $1.20. The larger model, `deepseek-v4-pro`, is roughly four to five times as expensive on every line.
+**The price list.** DeepSeek's <a href="https://api-docs.deepseek.com/quick_start/pricing/" target="_blank" rel="noopener noreferrer">published API prices</a> run two models and two tariffs. For `deepseek-flash` the prices per million tokens are: input that hits the cache, $0.003 off-peak and $0.006 at peak; input that misses the cache, $0.15 and $0.30; output, $0.60 and $1.20. The larger model, `deepseek-v4-pro`, is roughly three to four and a half times as expensive on the lines listed here.
 
 **The claims made about them.** The viral thread put the API at "$0.30 per million input and $1.20 per million output at peak", which is exactly right for the flash model's cache-miss input and its output. It then took the $38, assumed a rented B300 at $7 an hour, and arrived at 82 percent gross margin, noting that other estimates go higher.
 
@@ -71,7 +71,7 @@ That is a real contribution, and it cuts against the assumptions in the DHS proc
 
 The second half of the argument - that American labs charge $200 a month because you do not know what a token costs - does not survive DeepSeek's own price list.
 
-**DeepSeek charges four to five times more for its larger model than for its flash model.** At peak, `deepseek-v4-pro` is $1.32 per million on cache-miss input and $3.96 on output, against $0.30 and $1.20 for flash. The company that supposedly exposed the true cost of a token charges its own customers different prices for different models, because a bigger model at longer context costs more to serve. That is exactly what the American labs say.
+**DeepSeek charges roughly three to four and a half times more for its larger model than for its flash model.** At peak, `deepseek-v4-pro` is $1.32 per million on cache-miss input and $3.96 on output, against $0.30 and $1.20 for flash. The company that supposedly exposed the true cost of a token charges its own customers different prices for different models, because a bigger model at longer context costs more to serve. That is exactly what the American labs say.
 
 So the defensible version of the argument is this: a small, fast, cache-friendly model can be served very profitably at prices that feel impossibly cheap. A large model answering long questions with long answers is a different product with a different cost, and the $200-a-month subscription is not selling the same token.
 
@@ -85,7 +85,7 @@ At a blended $0.18 per million, which is what a cache-heavy mix implies, $200 a 
 
 Which means the argument from the thread proves less than it thinks. If a heavy user's $200 buys $20 of tokens at a provider's blended rate, the gap is not proof of extortion. It is what a subscription is: a fixed price for variable use, sold to a customer who wants the ceiling to be predictable. Most subscribers are paying for the option to use a lot, and most of them will not.
 
-That changes what the fair question is. Not "why does the subscription cost $200 when tokens cost $20", but "what is inside the $200 besides tokens". In the American labs' case the answer includes the frontier model itself, longer context, tools, and a margin that funds the next training run. Whether that is worth $200 is a judgement. It is not arithmetic.
+That changes what the fair question is. Not "why does the subscription cost $200 when tokens cost $20", but "what is inside the $200 besides tokens". In the American labs' case the answer includes the frontier model itself, longer context, tools, and a margin that funds the next training run. Whether that is worth $200 is a judgment. It is not arithmetic.
 
 **The mechanism behind cheap tokens is worth understanding too.** A large share of traffic to a coding assistant or a chat tool is a long, mostly unchanged prompt - a repository, a document, a conversation - sent again with a small addition. Caching that prefix means the provider processes it once and reuses the computation. DeepSeek charges a hundredth of the uncached price for it, which tells you how much cheaper it is to serve.
 

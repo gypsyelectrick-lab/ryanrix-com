@@ -81,7 +81,7 @@ Three things about that commitment are worth holding onto.
 
 The first is who it covers. "Without any increments" is doing a great deal of work in that sentence. It leaves out anyone with an additional state pension or protected payments on top of the flat rate. And it is written for pensioners whose sole income is the pension, which excludes anyone with a small works pension, a savings account earning interest, or a second pension from a lifetime of employment. LCP estimates that about 820,000 of the roughly 5.8 million people on the new State Pension will actually be in scope when the pledge starts - fewer than one in five of them, and about one in 16 pensioners overall.
 
-The second is that the mechanism does not exist yet. "Exploring the best way" is not a mechanism. The wording first appeared in the November 2025 Budget, was restated by a minister ten months later, and the detail is now due at the Budget on 28 October. Steve Webb, a former pensions minister and now a partner at LCP, called the government's plans "a mess".
+The second is that the mechanism does not exist yet. "Exploring the best way" is not a mechanism. The wording first appeared in the November 2025 Budget and was restated by a minister ten months later. Steve Webb, a former pensions minister and now a partner at LCP, called the government's plans "a mess".
 
 The third thing explains the first two.
 

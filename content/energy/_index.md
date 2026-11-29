@@ -27,4 +27,4 @@ You don't need a science degree. You just need to be willing to ask: who pays, w
 
 - **<a href="/energy/the-grid-that-isnt-there/" target="_blank" rel="noopener noreferrer">The Grid That Isn't There →</a>** - Britain paid over a billion pounds this year to switch its own wind off. The grid is the bottleneck, and nobody owns the bill.
 
-- **<a href="/energy/the-315-a-year-bill/" target="_blank" rel="noopener noreferrer">The £315-a-Year Bill →</a>** - The standing charge is the bill you pay before using a watt - and it is going up again.
+- **<a href="/energy/the-315-a-year-bill/" target="_blank" rel="noopener noreferrer">The £315-a-Year Bill →</a>** - The standing charge is the bill you pay before using a watt - and it barely moves when the cap does.

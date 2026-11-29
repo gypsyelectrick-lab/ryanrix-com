@@ -22,7 +22,7 @@ The result is always negative (higher price → lower quantity), but economists 
 
 ## Elastic vs. Inelastic
 
-**Elastic demand** (elasticity > 1) - quantity changes more than price. A 10% price increase leads to a 20% drop in sales. These are goods with close substitutes or that are luxuries. Examples: a particular brand of cereal, airline tickets for holidays, restaurant meals.
+**Elastic demand** (elasticity > 1) - quantity changes more than price. A 10% price increase leads to a 20% drop in sales. These are goods with close substitutes or that are luxuries. Examples: a particular brand of cereal, airline tickets for vacations, restaurant meals.
 
 **Inelastic demand** (elasticity < 1) - quantity changes less than price. A 10% price increase leads to only a 2% drop in sales. These are necessities with few substitutes. Examples: insulin, gas, electricity, basic food staples.
 
@@ -34,7 +34,7 @@ Four main factors:
 
 1. **Availability of substitutes** - more substitutes = more elastic. If your coffee shop raises prices by 20%, customers go to the one next door. If there is no next door, they pay.
 
-2. **Necessity vs. luxury** - necessities are inelastic (you need gas to get to work). Luxuries are elastic (you can skip the holiday).
+2. **Necessity vs. luxury** - necessities are inelastic (you need gas to get to work). Luxuries are elastic (you can skip the vacation).
 
 3. **Share of budget** - goods that take a small share of your budget are more inelastic (salt, matches). Goods that take a large share are more elastic (housing, cars).
 
