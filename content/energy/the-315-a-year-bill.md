@@ -1,10 +1,10 @@
 ---
 title: "The £315-a-Year Bill Before You Use a Watt"
-seo_title: "Why Your Energy Standing Charge Keeps Rising"
+seo_title: "Why Your Energy Standing Charge Barely Moves"
 menu: "The £315-a-Year Bill"
 date: 2026-08-20
 author: "Max Weber"
-description: "The £315-a-year bill you pay before using a watt is going up again."
+description: "The £315-a-year bill you pay before using a watt barely moves when the cap does."
 image: /images/the-315-a-year-bill.png
 draft: false
 weight: 50
@@ -60,7 +60,7 @@ In the middle of all this, the government cut VAT on electricity to zero percent
 
 Let us place the down payment next to the trajectory. The cap rose 13 percent in July, and it rose again in October. The cut is worth £43.51 a year. The July rise alone added well over £100 to the typical annual bill. A £43.51 gesture against that is not a down payment on lower bills; it is a receipt for one line of the bill, handed over while the other lines climb.
 
-The next cap is already set, and it makes the point harder. On 25 November, Ofgem confirmed the level for 1 January to 31 March 2027: £2,166 a year for a typical household, up 26 percent from the £1,723 set in October. The cause is wholesale gas, which roughly tripled after the conflict in the Middle East began, so the gas unit rate rises 33 percent and the electricity unit rate 19 percent. The standing charge moved by a tenth of a penny - 84.42 pence a day for the two fuels together, against 84.51. Every pound of that increase landed on the line that tracks the market. The fixed line, the £308, barely moved at all. The government's answer is about £100 for around 20 million households from January, which set beside a 26 percent rise is the same gesture as the £43.51, and arrives in the same post.
+The next cap is already set, and it makes the point harder. On 25 November, Ofgem confirmed the level for 1 January to 31 March 2027: £2,166 a year for a typical household, up 26 percent from the £1,723 set in October. The cause is wholesale gas, which roughly tripled after the conflict in the Middle East began, so the gas unit rate rises 33 percent and the electricity unit rate 19 percent. The standing charge moved by a tenth of a penny - 84.42 pence a day for the two fuels together, against 84.51. Every pound of that increase landed on the line that tracks the market. The fixed line, the £308, barely moved at all. The government's answer is about £100 for around 20 million households from January, which set beside a 26 percent rise is the same gesture as the £43.51, and arrives in the same mail.
 
 And remember the promise. The regulator consulted on zero and low standing charge tariffs. They were promised for January 2026. On the forum threads, households still ask where they are - the question threads run on, unanswered. The answer so far is a pilot. More on that in a moment.
 

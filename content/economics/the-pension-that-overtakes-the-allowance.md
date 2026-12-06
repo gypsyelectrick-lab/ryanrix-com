@@ -53,7 +53,7 @@ The State Pension rises under the triple lock: whichever is highest of September
 
 This year the full new State Pension pays £241.30 a week, or £12,547.60 a year. That is £22.40 below the tax line.
 
-Then, on 15 September, the <a href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/averageweeklyearningsingreatbritain/september2026" target="_blank" rel="noopener noreferrer">Office for National Statistics reported</a> that total earnings grew 3.9 percent over the three months to July. Inflation is running at 2.9 percent. The floor is 2.5 percent. Under the triple lock, the wage figure is the one that binds, which points to £250.70 a week from April 2027 - £13,036.40 a year, up £488.80.
+Then, on 15 September, the <a href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/averageweeklyearningsingreatbritain/september2026" target="_blank" rel="noopener noreferrer">Office for National Statistics reported</a> that total earnings grew 3.9 percent over the three months to July. The floor is 2.5 percent. Under the triple lock, the wage figure is the one that binds, which points to £250.70 a week from April 2027 - £13,036.40 a year, up £488.80.
 
 All three inputs are now in. September's inflation number came in at 3.5 percent on 21 October - below the 3.9 percent wage figure - so the wage leg binds and the direction is settled, not merely likely. From April, the standard pension crosses the standard allowance for the first time.
 
