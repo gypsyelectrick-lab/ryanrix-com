@@ -51,7 +51,7 @@ Wealth taxes are not a new idea. More than a dozen OECD countries have tried the
 
 The results were catastrophic. Capital flight since the ISF's inception is estimated at 200 billion euros. The French tax authority itself calculated that the annual economic cost of the tax - in lost investment, reduced economic activity, and avoidance - was roughly 7 billion euros, or about double what the tax actually raised. For every euro the ISF brought in, it cost the French economy two.
 
-The tax was finally abolished in 2018 and replaced with the IFI, which applies only to real estate. The logic was explicit: real estate cannot be moved to Belgium. A wealth tax on mobile assets had proven unworkable, so the government limited it to the one asset class that cannot flee. That, of course, has it's own problems.
+The tax was finally abolished in 2018 and replaced with the IFI, which applies only to real estate. The logic was explicit: real estate cannot be moved to Belgium. A wealth tax on mobile assets had proven unworkable, so the government limited it to the one asset class that cannot flee. That, of course, has its own problems.
 
 **Sweden's experiment.** In <a href="/economics/california-wealth-tax/" target="_blank" rel="noopener noreferrer">"California's Wealth Tax,"</a> we documented Sweden's experience with one of the most aggressive wealth taxes in the developed world. Introduced in 1947, it drove a massive exodus of entrepreneurs and business owners. Revenue peaked in the 1970s and then declined steadily, even as the wealth of the country's richest citizens grew. The tax rate went up while the tax base went down. Sweden abolished its wealth tax in 2007.
 

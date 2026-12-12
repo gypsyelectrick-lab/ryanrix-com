@@ -32,7 +32,7 @@ The money follows a predictable path. It is the same in London, Ottawa, Canberra
 
 **Layer two: the quango.** The department cannot give money directly without looking like it is buying influence. So it passes the funds to a non-departmental public body - a quango - that exists to distribute grants. The quango adds its own overhead, its own application forms, its own monitoring requirements, and its own strategic priorities.
 
-**Layer three: the specialist committee.** The quango convenes a panel of experts to evaluate grant applications. The panel includes academics who have built their careers on the same assumptions the grant is designed to confirm. Conflict of interest is not a concern here - it's absence is a feature. The panel wants to fund research that supports its worldview, because that worldview is the source of its members' professional standing.
+**Layer three: the specialist committee.** The quango convenes a panel of experts to evaluate grant applications. The panel includes academics who have built their careers on the same assumptions the grant is designed to confirm. Conflict of interest is not a concern here - its absence is a feature. The panel wants to fund research that supports its worldview, because that worldview is the source of its members' professional standing.
 
 **Layer four: the charity.** The charity writes the application, attends the interviews, submits the monitoring reports, and produces the final research. The conclusion was never in doubt. The grant specified it. The committee expected it. The department needs it. The charity cannot afford to surprise anyone, because next year's grant depends on this year's compliance.
 
