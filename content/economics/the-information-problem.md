@@ -60,9 +60,9 @@ The information problem is not just about communist central planning in the 20th
 
 - **Corporate planning** within large companies faces the same problem. The executive team cannot know what each local manager knows about their customers, their suppliers, or their team. The more layers between the decision-makers and the people with local knowledge, the worse the decisions.
 
-**AI is not going to fix this**
+### AI Is Not Going to Fix This
 
-It is tempting to thing that artificial intelligence is, one day, going to overcome this problem. Certainly, AI can do a lot, and is likely to get more capable still. But unless it can see into the changing whims of large groups of people, it will not know what the next craze will be, where the next disaster will strike, or how tastes will change. Only individuals acting in a free market can provide that information.
+It is tempting to think that artificial intelligence is, one day, going to overcome this problem. Certainly, AI can do a lot, and is likely to get more capable still. But unless it can see into the changing whims of large groups of people, it will not know what the next craze will be, where the next disaster will strike, or how tastes will change. Only individuals acting in a free market can provide that information.
 
 ### The Limits of Planning
 

@@ -25,6 +25,6 @@ You don't need a science degree. You just need to be willing to ask: who pays, w
 
 - **<a href="/energy/carbon-tax-already-exists/" target="_blank" rel="noopener noreferrer">The Carbon Tax That Already Exists →</a>** - The UK already prices carbon at over £229 per tonne through fuel duty. Every additional carbon tax is double taxation on a problem that has already been priced. The debate about carbon pricing needs to start from this fact, not pretend it doesn't exist.
 
-- **<a href="/energy/the-grid-that-isnt-there/" target="_blank" rel="noopener noreferrer">The Grid That Isn't There →</a>** - Britain paid over a billion pounds this year to switch its own wind off. The grid is the bottleneck, and nobody owns the bill.
+- **<a href="/energy/the-grid-that-isnt-there/" target="_blank" rel="noopener noreferrer">The Grid That Isn't There →</a>** - Britain paid over a billion pounds to switch off its wind and pay gas to run. The grid is the bottleneck, and nobody owns the bill.
 
 - **<a href="/energy/the-315-a-year-bill/" target="_blank" rel="noopener noreferrer">The £315-a-Year Bill →</a>** - The standing charge is the bill you pay before using a watt - and it barely moves when the cap does.

@@ -1,10 +1,10 @@
 ---
-title: "The Grid That Isn't There: Britain Paid £1 Billion This Year to Switch Off Its Own Wind"
-seo_title: "Why Britain Pays Wind Farms to Stop"
+title: "The Grid That Isn't There: Britain Paid £1 Billion to Switch Off Wind and Switch On Gas"
+seo_title: "Why Britain Pays Wind Farms to Stop and Gas to Run"
 menu: "The Grid That Isn't There"
 date: 2026-08-20
 author: "Max Weber"
-description: "Britain paid over a billion pounds this year to switch its own wind off."
+description: "Britain paid over a billion pounds to switch off its wind and pay gas to run."
 image: /images/the-grid-that-isnt-there.png
 draft: false
 weight: 40
@@ -12,9 +12,9 @@ tags: ["energy", "grid", "wind", "curtailment", "constraints", "uk"]
 levels: "intermediate"
 ---
 
-Britain has spent more than a billion pounds this year paying wind farms to stop producing electricity. That is not a typo. The country built the wind, subsidized the wind, celebrated the wind, and now pays the wind to sit still, because the grid that would carry the wind to the cities was never built.
+Britain has spent more than a billion pounds this year paying wind farms to stop producing electricity, and paying gas plants to produce it instead. That is not a typo. The country built the wind, subsidized the wind, celebrated the wind, and now pays the wind to sit still, because the grid that would carry the wind to the cities was never built.
 
-The same week the money kept flowing, a poll found that more than two-thirds of British households are actively cutting their energy use because the bills are too high. Two-thirds. While the system pays generators not to run, households are turning things off to afford the standing charge. Both facts are true. They are the same story.
+The same week the money kept flowing, a poll found that more than two-thirds of British households are actively cutting their energy use because the bills are too high. Two-thirds. While the system pays generators not to run, households are turning things off to afford the bill. Both facts are true. They are the same story.
 
 ## The Physics No One Can Argue With
 
@@ -30,7 +30,7 @@ This is not exotic. Every electricity system with serious wind does this. Denmar
 
 ## The Line Item
 
-Here is how big. Constraint and thermal costs on the British system reached £1.383 billion so far this year, up 37 percent on the same period in 2025, according to NESO data tracked by the analyst Tim Harper. Wind turn-down alone, plus the replacement power bought to cover it, has passed £1 billion this year, according to The Times. The GB Renewables Map tracker counts 6,644 gigawatt-hours of generation curtailed so far in 2026, with £1.032 billion in combined curtailment and turn-up costs, of which £181.5 million is wind-specific curtailment payments at an average of about £27 per megawatt-hour. The top recipients are Seagreen and Moray East, two of the largest offshore wind farms in the country.
+Here is how big. Constraint and thermal costs on the British system reached £1.383 billion so far this year, up 37 percent on the same period in 2025, according to NESO data tracked by the analyst Tim Harper. Wind turn-down, plus the replacement power bought to cover it, has passed £1 billion this year, according to The Times. The GB Renewables Map tracker counts 6,644 gigawatt-hours of generation curtailed so far in 2026, with £1.032 billion in combined curtailment and turn-up costs, of which £181.5 million is wind-specific curtailment payments at an average of about £27 per megawatt-hour. The top recipients are Seagreen and Moray East, two of the largest offshore wind farms in the country.
 
 And the year is not over. NESO itself estimates that constraint payments could reach £3.2 billion over the next twelve months.
 
