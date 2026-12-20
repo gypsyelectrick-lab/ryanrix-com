@@ -6,7 +6,7 @@ menu: "Seen & Unseen"
 date: 2026-07-22
 image: /images/the-seen-and-the-unseen.png
 author: "Anna Karina"
-description: "The most important economic question is the one nobody asks: what don't we see?"
+description: "The most important economic question is what we are not seeing, and why."
 draft: false
 weight: 29
 tags: ["economics", "bastiat", "opportunity-cost", "seen-and-unseen", "advanced"]
@@ -38,7 +38,7 @@ The broken window creates visible economic activity. The unbroken window would h
 But those invisible effects are where the real economic consequences live.
 
 {{< quote author="Frederic Bastiat" >}}
-"There is only one difference between a bad economist and a good one: the bad economist confines himself to the visible effect; the good economist takes into account both the visible and the invisible."
+"There is only one difference between a bad economist and a good one: the bad economist confines himself to the visible effect; the good economist takes into account both the effect that can be seen and those effects that must be foreseen."
 {{< /quote >}}
 
 ---
@@ -63,7 +63,7 @@ What you do not see is the teenager who never got hired because the employer cou
 
 None of these things show up in the statistics the advocates cite. There is no government report called "Jobs That Would Have Existed." But the absence of evidence is not evidence of absence. The workers who never got their first job do not form a visible constituency. They are not a statistic. They are a gap in the data that looks like nothing happened.
 
-The Congressional Budget Office estimates that a $15 federal minimum wage would lift roughly 900,000 people out of poverty and cost roughly 1.4 million jobs. Both effects are real. The visible one gets the headlines. The invisible one gets a footnote. Which one matters more depends on whether you can see the faces of the people who never got the chance.
+The <a href="https://www.cbo.gov/publication/56975" target="_blank" rel="noopener noreferrer">Congressional Budget Office estimated in February 2021</a> that a $15 federal minimum wage would lift roughly 900,000 people out of poverty and cost roughly 1.4 million jobs. Both effects are real. The visible one gets the headlines. The invisible one gets a footnote. Which one matters more depends on whether you can see the faces of the people who never got the chance.
 
 ---
 
@@ -91,7 +91,7 @@ The political process amplifies this asymmetry. A politician who can point to a 
 
 This is not a conspiracy. It is an incentive structure. The people who benefit from visible policies are organized, vocal, and concentrated. The people who bear the invisible costs are diffuse, unaware, and often do not even know they were harmed. The worker who was never hired does not know they would have had a job. The entrepreneur who never started does not know what they would have built.
 
-Bastiat understood this 175 years ago. "The good economist," he wrote, "takes into account both the visible and the invisible. The bad economist confines himself to the visible." In other words, the good economist uses their imagination. They picture the world that would have been. They compare it to the world that is. They make their judgment based on the difference.
+Bastiat understood this 176 years ago. "The good economist," he wrote, "takes into account both the effect that can be seen and those effects that must be foreseen. The bad economist confines himself to the visible effect." In other words, the good economist uses their imagination. They picture the world that would have been. They compare it to the world that is. They make their judgment based on the difference.
 
 ---
 
@@ -108,7 +108,7 @@ The worst policies in history all share one feature: the benefits were visible a
 Learning to see the invisible is the single most useful economic skill you can develop. It will not make you popular at dinner parties. But it will make you harder to fool. And that, in the end, is what economics is for.
 
 {{< quote author="Frederic Bastiat" >}}
-"In the economic sphere an act, a habit, an institution, a law, gives rise not only to one effect but to a series of effects. Of these effects, the first alone is immediate; it appears simultaneously with its cause; it is seen. The other effects emerge only subsequently; they are not seen; we are fortunate if we foresee them."
+"In the economic sphere an act, a habit, an institution, a law produces not only one effect, but a series of effects. Of these effects, the first alone is immediate; it appears simultaneously with its cause; it is seen. The other effects emerge only subsequently; they are not seen; we are fortunate if we foresee them."
 {{< /quote >}}
 
 ---

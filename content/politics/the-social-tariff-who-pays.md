@@ -11,7 +11,7 @@ tags: ["politics"]
 levels: "intermediate"
 ---
 
-Three million households owe their energy supplier an average of £1,800. The price cap rose 4 percent this week to £1,723, a three-year high, and January is forecast to add another 9 percent. The industry has now priced the fix: a £1.9 billion social discount for 7.2 million households, paid for, it suggests, out of general taxation rather than bills.
+Three million households owe their energy supplier an average of £1,800. The price cap rose 4 percent this week to £1,723, a three-year high, and January's cap came in at £2,166, 26 percent above it. The industry has now priced the fix: a £1.9 billion social discount for 7.2 million households, paid for, it suggests, out of general taxation rather than bills.
 
 This is not about whether people need help. The numbers say they do. It is about who pays for the help - and the answer is not the one in the headlines.
 
@@ -19,7 +19,7 @@ This is not about whether people need help. The numbers say they do. It is about
 
 Household energy debt hit a record £6 billion at the end of June, and the industry body Energy UK projects £7 billion by the end of the year. More than three million customers are in debt or arrears, owing an average of about £1,800, and three-quarters of that total is arrears - unpaid bills with no repayment plan - the money least likely ever to be recovered. The debt charity StepChange sees an average of around £2,600 among the households that come to it for help.
 
-Bills are roughly 70 percent above their pre-2022 level. The electricity VAT cut is buried inside this week's cap print: the government removed VAT from electricity bills from October to March, lowering the cap by about £45. The visible tax was cut; the cap still rose. January is forecast worse - Cornwall Insight projects £1,872, about 9 percent above October, and some supplier forecasts run higher still.
+Bills are roughly 70 percent above their pre-2022 level. The electricity VAT cut is buried inside this week's cap print: the government removed VAT from electricity bills from October to March, lowering the cap by about £45. The visible tax was cut; the cap still rose. January came in worse - the cap was set at £2,166, 26 percent above October.
 
 These are not soft numbers. The industry has an interest in being paid, and its own figures document the failure.
 
