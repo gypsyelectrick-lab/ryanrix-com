@@ -83,7 +83,7 @@ The same pot pays both. The difference is which door the money comes out of, and
 
 ## The Elasticity Echo
 
-The state's model of the household is that price does not matter: people will pay whatever the bill says, so only a transfer can help them. Its model of the generator is the same: the windfall levy, raised to 55 percent in July, changes nothing about investment, so the revenue is free money. Both models deny that people and firms respond to the costs in front of them.
+The state's model of the household is that price does not matter: people will pay whatever the bill says, so only a transfer can help them. Its model of the generator is the same: the generator levy, raised to 55 percent in July, changes nothing about investment, so the revenue is free money. Both models deny that people and firms respond to the costs in front of them.
 
 But the discount is itself a bet on responsiveness: money in the pocket changes what a household can afford. If households were truly unresponsive to price, the rebate would be pointless - the bill would be paid or not, regardless. The state believes in responsiveness when it hands out help, and denies it when it taxes. That is the selective model of human nature mapped in <a href="/politics/the-elasticity-denial/" target="_blank" rel="noopener noreferrer">The Elasticity Denial</a>: behavior is elastic when elasticity serves the policy, and rigid when rigidity serves the policy.
 

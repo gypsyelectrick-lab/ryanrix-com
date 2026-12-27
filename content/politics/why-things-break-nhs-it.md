@@ -20,7 +20,7 @@ It cost roughly ten times that, delivered essentially nothing, and was dismantle
 
 ## The story
 
-The scale alone should have been the warning. The NHS is not one organization. It is dozens of hospital trusts, thousands of GP practices, and hundreds of thousands of clinicians, each with their own way of doing things, their own legacy systems, their own paper files. A single system for all of them would have been the largest software integration in human history, built by committee, delivered to a schedule set by politicians.
+The scale alone should have been the warning. The NHS is not one organization. It is dozens of hospital trusts, thousands of physician practices, and hundreds of thousands of clinicians, each with their own way of doing things, their own legacy systems, their own paper files. A single system for all of them would have been the largest software integration in human history, built by committee, delivered to a schedule set by politicians.
 
 The Department of Health decided to do it anyway, in one go, nationwide, with no pilot. Four regional suppliers were chosen to build it: BT, Accenture, CSC, and Fujitsu. Each was assigned a part of the country. Each was expected to deliver a care records system that had never been built anywhere in the world, to requirements that were still being written, against a deadline measured in years, not decades.
 
